@@ -1,9 +1,9 @@
-# 👋 Hey there! I'm Matheus Silvério
+## 👋 Hey there! I'm Matheus Silvério
 
 I'm a **Senior Software Engineer** focused on building **growth-driven systems** that directly impact business outcomes. My career sits at the intersection of **technology, product, and revenue**, where I design solutions that don’t just scale technically. They **move key metrics**.
----
 
-## 🚀 My journey
+
+### 🚀 My journey
 
 - **Escala10**: My first startup — where I learned how to build products under pressure, validate ideas, and deal with real market constraints.
 - **EzyLevers**: Built an eSports platform as CEO and full-stack engineer, combining **product strategy, growth thinking, and engineering execution**.
@@ -18,7 +18,7 @@ I'm a **Senior Software Engineer** focused on building **growth-driven systems**
 
 ---
 
-## 🧠 How I think
+### 🧠 How I think
 
 I don’t see code as the final product. Code is just the tool.
 
